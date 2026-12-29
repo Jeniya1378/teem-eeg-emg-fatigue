@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "TEEM: Task-aware EEG-EMG model for fatigue assessment in construction"
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+authors:
+  - family-names: Sultana
+    given-names: Jeniya
+    orcid: "https://orcid.org/0000-0002-5305-5473"
+    affiliation: "University of Texas at El Paso"
+  - family-names: Kim
+    given-names: "Jaeyoon (Jason)"
+    affiliation: "University of Texas at El Paso"

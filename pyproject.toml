@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teem-eeg-emg-fatigue"
+version = "1.0.0"
+description = "TEEM: task-aware EEG-EMG model for ranking mental and physical fatigue in construction activities"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Jeniya Sultana" }, { name = "Jaeyoon (Jason) Kim" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy", "pandas", "scipy", "scikit-learn", "torch", "matplotlib", "pillow",
+    "python-pptx", "joblib", "xgboost",
+]
+
+[project.scripts]
+teem = "teem:main"
+
+[tool.setuptools]
+py-modules = ["teem"]
+
+[tool.setuptools.packages.find]
+include = ["cdfn_v9*", "cdfn_v14_3_posture*"]
